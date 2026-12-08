@@ -213,10 +213,13 @@ Available at: https://drkentkuswanto.com.au/advantages-and-disadvantages-of-robo
   function displayWordCount(sectionId, outputId) {
     // Get the text content from the specified section
     const text = document.getElementById(sectionId).textContent;
+     
     // Split text into words based on spaces and filter out any empty strings
     const wordArray = text.trim().split(/\s+/);
+     
     // Count the words
     const wordCount = wordArray.length;
+     
     // Return the word count for summing purposes
     return wordCount;
   }
@@ -224,9 +227,12 @@ Available at: https://drkentkuswanto.com.au/advantages-and-disadvantages-of-robo
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("Introduction_InText");
-    const AnalysisCount = displayWordCount("Analysis_InText");
+    const The da Vinci robotic surgery systemCount = displayWordCount("The da Vinci robotic surgery system_InText");
+    const AdvantagesCount = displayWordCount("Advantages_InText");
+    const DisadvantagesCount = displayWordCount("Disadvantages_InText");
+    const Future developmentsCount = displayWordCount("Future developments_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount = IntroductionCount + The da Vinci robotic surgery systemCount + AdvantagesCount + DisadvatagesCount + Future developmentsCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
