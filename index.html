@@ -4,6 +4,34 @@
 <head>
 
 <img src ="WebBanner2026.png" alt="Banner" width="500" height="100">
+   <button id="theme-toggle">🌙 Dark mode</button>
+   body {
+    background-color: white;
+    color: #222;
+    transition: 0.3s;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+button {
+    padding: 10px 16px;
+    cursor: pointer;
+}
+   const toggle = document.getElementById("theme-toggle");
+
+toggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        toggle.textContent = "☀️ Light mode";
+    } else {
+        toggle.textContent = "🌙 Dark mode";
+    }
+});
+   
 <h1><b>ENG0018 COMPUTER LABORTORY 2026/27</b></h1>
 <H2>Student URN: 6968499 </H2>
 
@@ -47,35 +75,6 @@ p.ex1 {
 </style>
 <body style="background-color:#FFFFFF;margin-left:50px;">
 <hr>
-
-<button id="theme-toggle">🌙 Dark mode</button>
-   body {
-    background-color: white;
-    color: #222;
-    transition: 0.3s;
-}
-
-body.dark-mode {
-    background-color: #121212;
-    color: white;
-}
-
-button {
-    padding: 10px 16px;
-    cursor: pointer;
-}
-   const toggle = document.getElementById("theme-toggle");
-
-toggle.addEventListener("click", () => {
-    document.body.classList.toggle("dark-mode");
-
-    if (document.body.classList.contains("dark-mode")) {
-        toggle.textContent = "☀️ Light mode";
-    } else {
-        toggle.textContent = "🌙 Dark mode";
-    }
-});
-   
    
 <!table of contents>
 <table>
