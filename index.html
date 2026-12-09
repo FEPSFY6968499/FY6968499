@@ -12,25 +12,27 @@
 <hr>
 <!style for tables>
    <style>
-      table {
-         font-family :arial, sans-serif;
-         border-collapse: collapse;
-         width: 30%;
-
-         }
-
-         td, th {
-            border: 1px solid #dddddd;
-            text-align: left;
-            padding: 8px;
-         }
-         tr:nth-child(even) {
-            background-colour : #dddddd;
       }
 
+.toc-table tr:nth-child(even) td {
+    background-color: #edf1f5;
+}
 
+.toc-table tr:hover td {
+    background-color: #dce7f2;
+    transition: 0.2s ease;
+}
 
-      
+.toc-table a {
+    color: #263b57;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+}
+
+.toc-table a:hover {
+    text-decoration: underline;
+}
 
   </style>
 
@@ -51,7 +53,7 @@ p.ex1 {
    
 
 <!table of contents>
-<table>
+<table class="toc-table">
 
 <tr>
    <th><h3>Table of contents</h3></th>
@@ -78,7 +80,7 @@ p.ex1 {
 <tr>
    <td><a href="#references">References</td>
 </tr>
-   </table>
+   </table class="toc-table">
 <h3 id="Abstract">Abstract</h3>
 <p>
    <pre>
