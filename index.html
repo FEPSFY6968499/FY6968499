@@ -155,6 +155,27 @@ body.dark-mode #darkModeToggle {
     background-color: #eeeeee;
     color: #222222;
 }
+.comparison-table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.comparison-table th,
+.comparison-table td {
+    border: 1px solid #999;
+    padding: 12px 15px;
+}
+
+.comparison-table th {
+    background-color: #dbeafe;
+    color: black;
+}
+
+.comparison-table tr:nth-child(even) {
+    background-color: rgba(128, 128, 128, 0.08);
+}
 
 </style>
 </head>
@@ -245,7 +266,7 @@ body.dark-mode #darkModeToggle {
    lowers the risk of infections. This also enables a shorter hospital stay and quicker recovery. Other benefits may also include less pain, less blood loss and 
    smaller or less noticeable scars (Mayo Clinic, 2024).
    </pre>
-<table>
+<table class="comparison-table">
   <thead>
     <tr>
       <th>Feature</th>
